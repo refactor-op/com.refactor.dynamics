@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Refactor.Dynamics
+namespace Refactor.Dynamics.Unity
 {
     /// <summary>Provides Unity-serializable, validated second-order response coefficients.</summary>
     [Serializable]
