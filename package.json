@@ -1,0 +1,19 @@
+{
+  "name": "com.refactor.dynamics",
+  "version": "0.1.0",
+  "displayName": "Refactor.Dynamics",
+  "description": "Scalar second-order dynamics with explicit state.",
+  "unity": "2023.2",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/refactor-op/com.refactor.dynamics.git"
+  },
+  "samples": [
+    {
+      "displayName": "Dynamics Demo",
+      "description": "Drag a target and adjust the response.",
+      "path": "Samples~/DynamicsDemo"
+    }
+  ]
+}

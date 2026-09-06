@@ -1,0 +1,17 @@
+{
+    "name": "Refactor.Dynamics.Demo",
+    "rootNamespace": "Refactor.Dynamics.Demo",
+    "references": [
+        "Refactor.Dynamics",
+        "Refactor.Dynamics.Unity"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
