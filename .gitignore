@@ -1,5 +1,8 @@
 /.idea/
 /.vs/
 *.csproj
+!verification~/headless/Headless.csproj
 *.sln
 *.user
+bin/
+obj/
